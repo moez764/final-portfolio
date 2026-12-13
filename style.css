@@ -228,3 +228,6 @@ html.venom-grab h1{text-shadow:var(--gx,3px) 0 rgba(255,40,80,.55),calc(var(--gx
 .venom-btn[aria-checked="true"] .v-track{background:rgba(255,255,255,.5)}
 .venom-btn[aria-checked="true"] .v-track i{transform:translateX(16px)}
 @media (prefers-reduced-motion:reduce){.venom-btn{animation:none}}
+
+.gone{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border:1px dashed var(--line);border-radius:12px}
+.gone span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
