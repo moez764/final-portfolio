@@ -33,10 +33,10 @@ function normalize(){
   S.sections=(S.sections||[]).concat(SEC_DEFAULTS.filter(c=>!have.has(c.key)).map(c=>Object.assign({},c)));
 }
 normalize();
-const tx=k=>S.text[k]!=null?S.text[k]:DEFAULT_TEXT[k];
+const txt=k=>S.text[k]!=null?S.text[k]:DEFAULT_TEXT[k];
 const secCfg=id=>S.sections.find(c=>c.key===id)||SEC_DEFAULTS.find(c=>c.key===id);
 const firstSec=()=>{const c=S.sections.find(c=>c.show&&c.key!=='contact');return c?c.key:'contact';};
-const ctaHtml=()=>(secCfg('contact').show&&tx('heroCta1')?'<a class="btn primary" href="#contact">'+esc(tx('heroCta1'))+'</a>':'')+(tx('heroCta2')?'<a class="btn" href="#'+firstSec()+'">'+esc(tx('heroCta2'))+'</a>':'');
+const ctaHtml=()=>(secCfg('contact').show&&txt('heroCta1')?'<a class="btn primary" href="#contact">'+esc(txt('heroCta1'))+'</a>':'')+(txt('heroCta2')?'<a class="btn" href="#'+firstSec()+'">'+esc(txt('heroCta2'))+'</a>':'');
 const PDF_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/><path d="M9 14h6M9 17h6"/></svg>';
 
 /* ---------- helpers ---------- */
@@ -61,7 +61,7 @@ function statVal(st){
   }
 }
 function thumb(it){
-  if(!it.file) return '<div class="thumb mono">'+esc(tx('noFile'))+'</div>';
+  if(!it.file) return '<div class="thumb mono">'+esc(txt('noFile'))+'</div>';
   if((it.ctype||'').startsWith('image/')) return '<div class="thumb"><img src="'+blob(it.file)+'" alt="" loading="lazy"></div>';
   return '<div class="thumb">'+PDF_SVG+'</div>';
 }
@@ -74,7 +74,7 @@ function hero(){
   const ph=p.photo?'<img src="'+blob(p.photo)+'" alt="Portrait of '+esc(p.name)+'">':'<span class="ph">'+esc(p.name.split(/\s+/).map(w=>w[0]).join('').slice(0,2))+'</span>';
   return '<header class="hero"><div class="wrap"><div class="hero-in"><div>'
    +(p.eyebrow?'<p class="eyebrow">'+esc(p.eyebrow)+'</p>':'')
-   +'<h1><span class="hello">'+esc(tx('heroHello'))+'</span>'+esc(p.name)+'</h1>'
+   +'<h1><span class="hello">'+esc(txt('heroHello'))+'</span>'+esc(p.name)+'</h1>'
    +(p.tagline?'<p class="tagline">'+esc(p.tagline)+'</p>':'')
    +(p.bio?'<p class="bio">'+esc(p.bio)+'</p>':'')
    +'<div class="cta">'+ctaHtml()+'</div></div>'
@@ -86,7 +86,7 @@ function leadership(){
    +(S.leadership.length?'<div class="grid">'+S.leadership.map(l=>'<article class="tile">'+cover(l.image)
      +'<div class="tile-top"><span class="mono">'+esc(l.period)+'</span>'+sample(l)+'</div><h3>'+esc(l.role)+'</h3>'
      +(l.org?'<p class="org">'+esc(l.org)+'</p>':'')+(l.summary?'<p>'+esc(l.summary)+'</p>':'')
-     +((l.initiatives||[]).length?'<h4>'+esc(tx('initLabel'))+'</h4><ul class="inits">'+l.initiatives.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'')
+     +((l.initiatives||[]).length?'<h4>'+esc(txt('initLabel'))+'</h4><ul class="inits">'+l.initiatives.map(i=>'<li>'+esc(i)+'</li>').join('')+'</ul>':'')
      +'</article>').join('')+'</div>':emptyNote('No leadership roles yet.'))+'</div></section>';
 }
 function badgeTile(b){
@@ -97,23 +97,23 @@ function badges(){
   const bs=S.badges.filter(b=>b.type!=='programme'),ps=S.badges.filter(b=>b.type==='programme');
   const grp=(t,a)=>a.length?'<div class="sub">'+t+' <i>'+a.length+'</i></div><div class="grid sm">'+a.map(badgeTile).join('')+'</div>':'';
   return '<section class="sec" id="badges"><div class="wrap">'+secHead('badges','Badges and programmes','Recognition I have earned and programmes I am part of.')
-   +(S.badges.length?grp(esc(tx('subProgrammes')),ps)+grp(esc(tx('subBadges')),bs):emptyNote('No badges or programmes yet.'))+'</div></section>';
+   +(S.badges.length?grp(esc(txt('subProgrammes')),ps)+grp(esc(txt('subBadges')),bs):emptyNote('No badges or programmes yet.'))+'</div></section>';
 }
 function skills(){
   return '<section class="sec" id="skills"><div class="wrap">'+secHead('skills','Skills','What I can do and where I put it to use.')
    +(S.skills.length?'<div class="grid">'+S.skills.map(k=>{const l=Math.min(5,Math.max(1,Number(k.level)||1));
      return '<article class="tile"><div class="tile-top"><span class="mono">'+esc(k.cat)+'</span>'+sample(k)+'</div><h3>'+esc(k.name)+'</h3>'
-      +'<div class="lvl mono"><span>'+esc(tx('lvl'+l))+'</span><span>'+l+'/5</span></div><div class="pips" aria-hidden="true">'+[1,2,3,4,5].map(i=>'<i class="'+(i<=l?'on':'')+'"></i>').join('')+'</div>'
-      +(k.how?'<h4>'+esc(tx('howLabel'))+'</h4><p>'+esc(k.how)+'</p>':'')+'</article>';}).join('')+'</div>':emptyNote('No skills yet.'))+'</div></section>';
+      +'<div class="lvl mono"><span>'+esc(txt('lvl'+l))+'</span><span>'+l+'/5</span></div><div class="pips" aria-hidden="true">'+[1,2,3,4,5].map(i=>'<i class="'+(i<=l?'on':'')+'"></i>').join('')+'</div>'
+      +(k.how?'<h4>'+esc(txt('howLabel'))+'</h4><p>'+esc(k.how)+'</p>':'')+'</article>';}).join('')+'</div>':emptyNote('No skills yet.'))+'</div></section>';
 }
 function academicBody(){
   const y=S.years.find(x=>x.id===yearSel)||S.years[0];
   if(!y) return '';
   return (y.summary?'<p class="year-sum">'+esc(y.summary)+'</p>':'')
    +(y.reports.length?'<div class="grid sm">'+y.reports.map(r=>{
-      const inner=thumb(r)+'<div class="tile-top"><h3>'+esc(r.title)+'</h3>'+sample(r)+'</div>'+(r.file?'<span class="open">'+esc(tx('openReport'))+'</span>':'');
+      const inner=thumb(r)+'<div class="tile-top"><h3>'+esc(r.title)+'</h3>'+sample(r)+'</div>'+(r.file?'<span class="open">'+esc(txt('openReport'))+'</span>':'');
       return r.file?'<a class="tile doc" href="'+blob(r.file)+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="tile">'+inner+'</div>';
-    }).join('')+'</div>':'<div class="empty">'+esc(tx('yearEmpty').replace('{year}',y.label))+'</div>');
+    }).join('')+'</div>':'<div class="empty">'+esc(txt('yearEmpty').replace('{year}',y.label))+'</div>');
 }
 function academic(){
   if(!S.years.some(y=>y.id===yearSel)) yearSel=S.years[0]&&S.years[0].id;
@@ -124,8 +124,8 @@ function certificates(){
   const known=new Set(S.cats.map(c=>c.id));
   const groups=S.cats.map(c=>({name:c.name,items:S.certs.filter(t=>t.cat===c.id)}));
   const rest=S.certs.filter(t=>!known.has(t.cat));
-  if(rest.length) groups.push({name:tx('subOther'),items:rest});
-  const tile=t=>{const inner=thumb(t)+'<div class="tile-top"><h3>'+esc(t.title)+'</h3>'+sample(t)+'</div><p>'+esc([t.issuer,t.date].filter(Boolean).join(' · '))+'</p>'+(t.file?'<span class="open">'+esc(tx('viewCert'))+'</span>':'');
+  if(rest.length) groups.push({name:txt('subOther'),items:rest});
+  const tile=t=>{const inner=thumb(t)+'<div class="tile-top"><h3>'+esc(t.title)+'</h3>'+sample(t)+'</div><p>'+esc([t.issuer,t.date].filter(Boolean).join(' · '))+'</p>'+(t.file?'<span class="open">'+esc(txt('viewCert'))+'</span>':'');
     return t.file?'<a class="tile doc" href="'+blob(t.file)+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="tile">'+inner+'</div>';};
   const shown=groups.filter(g=>g.items.length);
   return '<section class="sec" id="certificates"><div class="wrap">'+secHead('certificates','Certificates','Grouped by category.')
@@ -136,15 +136,15 @@ function activities(){
   const c=S.acts.filter(a=>a.kind==='competition'),s=S.acts.filter(a=>a.kind!=='competition');
   const grp=(t,a)=>a.length?'<div class="sub">'+t+' <i>'+a.length+'</i></div><div class="grid">'+a.map(tile).join('')+'</div>':'';
   return '<section class="sec" id="activities"><div class="wrap">'+secHead('activities','Competitions and activities','What I work on for my school and the competitions I have entered.')
-   +(S.acts.length?grp(esc(tx('subCompetitions')),c)+grp(esc(tx('subSchoolActs')),s):emptyNote('No competitions or activities yet.'))+'</div></section>';
+   +(S.acts.length?grp(esc(txt('subCompetitions')),c)+grp(esc(txt('subSchoolActs')),s):emptyNote('No competitions or activities yet.'))+'</div></section>';
 }
 function contact(){
   const p=S.profile;
   const links=(p.links||[]).map(l=>{const [a,b]=l.split('|').map(x=>x.trim());return {label:b?a:safeUrl(a),url:safeUrl(b||a)};}).filter(l=>l.url);
   return '<section class="sec" id="contact"><div class="wrap"><div class="contact"><div><h3>'+esc(secCfg('contact').title)+'</h3><p>'+esc(p.contactText)+'</p></div><div class="rows">'
-   +(p.email?'<div class="row"><span>'+esc(p.email)+'</span><button type="button" data-copy="'+esc(p.email)+'">'+esc(tx('copyBtn'))+'</button></div>':'')
-   +(p.phone?'<div class="row"><span>'+esc(p.phone)+'</span><button type="button" data-copy="'+esc(p.phone)+'">'+esc(tx('copyBtn'))+'</button></div>':'')
-   +links.map(l=>'<div class="row"><span>'+esc(l.label)+'</span><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(tx('visitBtn'))+'</a></div>').join('')
+   +(p.email?'<div class="row"><span>'+esc(p.email)+'</span><button type="button" data-copy="'+esc(p.email)+'">'+esc(txt('copyBtn'))+'</button></div>':'')
+   +(p.phone?'<div class="row"><span>'+esc(p.phone)+'</span><button type="button" data-copy="'+esc(p.phone)+'">'+esc(txt('copyBtn'))+'</button></div>':'')
+   +links.map(l=>'<div class="row"><span>'+esc(l.label)+'</span><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(txt('visitBtn'))+'</a></div>').join('')
    +(!p.email&&!p.phone&&!links.length?'<div class="empty">Add an email, phone number or links from the edit panel.</div>':'')
    +'</div></div></div></section>';
 }
@@ -155,9 +155,9 @@ function render(){
   $('#app').innerHTML='<div class="top"><div class="wrap"><a class="brand" href="#top" aria-label="Top of page">'+esc(S.profile.name.split(/\s+/).map(w=>w[0]).join('').slice(0,2))+'</a><nav class="links" aria-label="Sections">'
    +shown.map(c=>'<a href="#'+c.key+'">'+esc(c.nav)+'</a>').join('')+'</nav></div></div><div id="top">'+hero()
    +shown.map(c=>BUILD[c.key]()).join('')
-   +'<footer><div class="wrap">'+esc(tx('footer').replace('{year}',new Date().getFullYear()).replace('{name}',S.profile.name))+'</div></footer></div>'
+   +'<footer><div class="wrap">'+esc(txt('footer').replace('{year}',new Date().getFullYear()).replace('{name}',S.profile.name))+'</div></footer></div>'
    +(editor&&!adminOpen?'<button type="button" class="btn primary fab" data-act="openAdmin">Edit site'+(dirty?' · unsaved changes':'')+'</button>':'');
-  document.title=tx('pageTitle')||S.profile.name;
+  document.title=txt('pageTitle')||S.profile.name;
 }
 
 /* ---------- admin schemas ---------- */
@@ -173,7 +173,7 @@ const SCH={
     {k:'value',l:'Number (used only when Counts is "A number I type")',t:'number'}]},
   leadership:{noun:'leadership role',blank:'leadership',title:i=>i.role,fields:[{k:'image',l:'Photo (optional)',t:'image'},T('role','Role'),T('org','Organisation'),T('period','Period, for example 2025 to 2026'),{k:'summary',l:'About the role',t:'textarea'},{k:'initiatives',l:'Initiatives you took (one per line)',t:'lines'}]},
   badges:{noun:'badge or programme',blank:'badges',title:i=>i.title,fields:[{k:'image',l:'Logo or image (optional)',t:'image'},T('title','Title'),{k:'type',l:'Type',t:'select',opts:()=>[['badge','Badge'],['programme','Programme']]},T('org','Awarded or run by'),T('year','Year'),{k:'desc',l:'Description',t:'textarea'}]},
-  skills:{noun:'skill',blank:'skills',title:i=>i.name,fields:[T('name','Skill'),T('cat','Category'),{k:'level',l:'Level',t:'select',num:true,opts:()=>[1,2,3,4,5].map(i=>[i,i+' · '+tx('lvl'+i)])},{k:'how',l:'How I use it',t:'textarea'}]},
+  skills:{noun:'skill',blank:'skills',title:i=>i.name,fields:[T('name','Skill'),T('cat','Category'),{k:'level',l:'Level',t:'select',num:true,opts:()=>[1,2,3,4,5].map(i=>[i,i+' · '+txt('lvl'+i)])},{k:'how',l:'How I use it',t:'textarea'}]},
   years:{noun:'school year',blank:'years',title:i=>i.label,fields:[T('label','Year label, for example Year 10'),{k:'summary',l:'Short note about this year',t:'textarea'}],
     extra:(it,p)=>'<h4>Report cards for this year</h4>'+listEditor(p+'.reports',SCH.reports)},
   reports:{noun:'report card',blank:'reports',title:i=>i.title,fields:[T('title','Title, for example Term 1 report card'),{k:'file',l:'Report card file (PDF or image)',t:'file'}]},
@@ -350,7 +350,7 @@ document.addEventListener('click',async e=>{
   const y=e.target.closest('[data-year]');
   if(y){yearSel=y.dataset.year;document.querySelectorAll('[data-year]').forEach(b=>b.setAttribute('aria-selected',String(b===y)));$('#acad-body').innerHTML=academicBody();return;}
   const cp=e.target.closest('[data-copy]');
-  if(cp){try{await navigator.clipboard.writeText(cp.dataset.copy);cp.textContent='Copied';}catch(_){const r=document.createRange();r.selectNodeContents(cp.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected';}setTimeout(()=>{cp.textContent=tx('copyBtn');},1600);return;}
+  if(cp){try{await navigator.clipboard.writeText(cp.dataset.copy);cp.textContent='Copied';}catch(_){const r=document.createRange();r.selectNodeContents(cp.previousElementSibling);const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected';}setTimeout(()=>{cp.textContent=txt('copyBtn');},1600);return;}
   const sh=e.target.closest('.sec-head');
   if(sh&&editor){const key=sh.closest('section')&&sh.closest('section').id,i=S.sections.findIndex(c=>c.key===key);if(i>=0){tab='sections';open.add('sections.'+i);adminOpen=true;full();return;}}
   const tb=e.target.closest('[data-tab]');
@@ -456,7 +456,7 @@ function initMotion(){
 function openModal(tile){
   const m=document.createElement('div');m.className='modal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Details');
   const c=document.createElement('div');c.className='tile modal-card';c.innerHTML=tile.innerHTML;
-  const x=document.createElement('button');x.type='button';x.className='btn sm modal-x';x.textContent=tx('modalClose');
+  const x=document.createElement('button');x.type='button';x.className='btn sm modal-x';x.textContent=txt('modalClose');
   c.appendChild(x);m.appendChild(c);document.body.appendChild(m);document.body.style.overflow='hidden';
   const prev=document.activeElement;
   const key=e=>{if(e.key==='Escape')close();};
@@ -496,16 +496,16 @@ function initCursor(){
     if(!t||!t.closest)return '';
     if(t.closest('.drawer,input,textarea,select'))return null;
     if(CurHook.label)return CurHook.label;
-    if(t.closest('.venom-btn'))return CurHook.on?tx('curLight'):tx('curDark');
-    if(t.classList.contains('modal')||t.closest('.modal-x'))return tx('curClose');
+    if(t.closest('.venom-btn'))return CurHook.on?txt('curLight'):txt('curDark');
+    if(t.classList.contains('modal')||t.closest('.modal-x'))return txt('curClose');
     if(t.closest('.modal-card'))return '';
-    if(t.closest('[data-year]'))return tx('curSelect');
-    if(t.closest('[data-copy]'))return tx('curCopy');
-    if(t.closest('.row a'))return tx('curVisit');
-    if(t.closest('a.doc'))return tx('curOpen');
-    if(t.closest('.links a,.brand,.cta a'))return tx('curGo');
+    if(t.closest('[data-year]'))return txt('curSelect');
+    if(t.closest('[data-copy]'))return txt('curCopy');
+    if(t.closest('.row a'))return txt('curVisit');
+    if(t.closest('a.doc'))return txt('curOpen');
+    if(t.closest('.links a,.brand,.cta a'))return txt('curGo');
     const tile=t.closest('.tile');
-    if(tile&&isDetailTile(tile))return tx('curMore');
+    if(tile&&isDetailTile(tile))return txt('curMore');
     return '';
   };
   const apply=l=>{
@@ -536,8 +536,8 @@ function initVenom(){
   const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   const root=document.documentElement;
   const mk=(tag,cls)=>{const e=document.createElement(tag);e.className=cls;return e;};
-  const btn=mk('button','venom-btn');btn.type='button';btn.setAttribute('role','switch');btn.setAttribute('aria-checked','false');btn.setAttribute('aria-label',tx('themeLabel'));
-  btn.innerHTML='<span class="v-eyes" aria-hidden="true"><i></i><i></i></span><span class="v-text">'+esc(tx('themeLabel'))+'</span><span class="v-track" aria-hidden="true"><i></i></span>';
+  const btn=mk('button','venom-btn');btn.type='button';btn.setAttribute('role','switch');btn.setAttribute('aria-checked','false');btn.setAttribute('aria-label',txt('themeLabel'));
+  btn.innerHTML='<span class="v-eyes" aria-hidden="true"><i></i><i></i></span><span class="v-text">'+esc(txt('themeLabel'))+'</span><span class="v-track" aria-hidden="true"><i></i></span>';
   const veil=mk('div','venom-veil'),ooze=mk('div','venom-ooze'),cv=mk('canvas','venom-cv');
   [veil,ooze,cv].forEach(e=>e.setAttribute('aria-hidden','true'));
   document.body.append(veil,ooze,cv,btn);
@@ -553,7 +553,7 @@ function initVenom(){
   const mapFn=(x,y)=>{const k=.55*p,t=performance.now()/80;return [x+(bx-x)*k+Math.sin(t)*1.6*p,y+(by-y)*k+Math.cos(t*1.3)*1.6*p];};
   const setApply=l=>{CurHook.label=l;if(CurHook.apply)CurHook.apply(l);if(CurHook.kick)CurHook.kick();};
   function jolt(){els.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom<0||r.top>H)return;try{e.animate([{scale:'1'},{scale:'1.045'},{scale:'.992'},{scale:'1'}],{duration:420,easing:'ease-out'});}catch(_){}});}
-  function grab(){grabbed=true;grabT=0;root.classList.add('venom-grab');CurHook.map=mapFn;setApply(tx('curGrab'));els=tiles();reacted=true;jolt();}
+  function grab(){grabbed=true;grabT=0;root.classList.add('venom-grab');CurHook.map=mapFn;setApply(txt('curGrab'));els=tiles();reacted=true;jolt();}
   function release(){grabbed=false;cool=1100;root.classList.remove('venom-grab');CurHook.map=null;setApply('');}
   function clearReact(){els.forEach(e=>{e.style.translate='';e.style.rotate='';});reacted=false;}
   function react(){
