@@ -44,7 +44,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       "id": "s6",
-      "label": "Programmes and Initiatves",
+      "label": "Badges and Programmes",
       "source": "badges",
       "value": 0
     }
