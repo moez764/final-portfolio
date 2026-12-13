@@ -24,3 +24,4 @@ Leave admin.html out if you like. The site works without it.
 YOUR OWN ADDRESS
 Buy a domain (for example moezalswafeeri.com) from any registrar, then add it
 in your host's "Domain settings" and follow the DNS steps it shows.
+maybe
