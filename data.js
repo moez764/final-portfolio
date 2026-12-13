@@ -2,14 +2,17 @@ window.PORTFOLIO_DATA = {
   "profile": {
     "name": "Moez Alswafeeri",
     "eyebrow": "Student portfolio",
-    "tagline": "Student, team leader and lifelong learner.",
-    "bio": "Add a short introduction about yourself from the edit panel. This text is a sample.",
-    "photo": "",
-    "email": "",
-    "phone": "",
+    "tagline": "Student, Leader, and Lifelong Learner",
+    "bio": "A High Achieving Student from The Westminster School, Dubai\nI'm willing to learn, adapt, and take action.",
+    "photo": "uploads/r1ivfq2-6m9a7485-copy.png",
+    "email": "moezrezeq06@hotmail.com",
+    "phone": "+971 55 560 4406",
     "contactText": "Have a question, an opportunity or an idea to share? Send me a message.",
-    "links": [],
-    "sample": true
+    "links": [
+      "Whatsapp | https://wa.me/971555604406",
+      "Telegram | https://t.me/moezalswafeeri"
+    ],
+    "sample": false
   },
   "stats": [
     {
@@ -44,24 +47,76 @@ window.PORTFOLIO_DATA = {
     },
     {
       "id": "s6",
-      "label": "Badges and Programmes",
+      "label": "Badges and programmes",
       "source": "badges",
       "value": 0
     }
   ],
   "leadership": [
     {
-      "id": "l1",
-      "role": "Student Council President",
-      "org": "School Student Council",
-      "period": "2025 to 2026",
-      "summary": "Sample role. Describe what you were responsible for.",
+      "id": "r7uhuf1",
+      "role": "Head of Presidents",
+      "org": "House of Wisdom",
+      "period": "Year 11 (2026-2027)",
+      "summary": "Currently leading the student president team for the House of Wisdom, overseeing daily school duties, dispersal operations, and ongoing student leadership initiatives throughout the academic year.",
       "initiatives": [
-        "Sample initiative: launched a weekly peer tutoring programme",
-        "Sample initiative: organised a school-wide charity drive"
+        "Organising duty and end-of-day dispersal routines for the current academic year",
+        "Coordinating student presidents to support daily school operations and upcoming house activities"
+      ],
+      "image": ""
+    },
+    {
+      "id": "gd6efb6",
+      "role": "Assistant Head of Presidents",
+      "org": "House of Wisdom",
+      "period": "Year 10 (2025-2026)",
+      "summary": "Assisted in leading student presidents, overseeing daily school duties, and managing end-of-day dispersal operations for the floor. Coordinated student conduct and uniform compliance while planning and hosting school-wide health and wellbeing awareness assemblies.",
+      "initiatives": [
+        "Organised and hosted school-wide awareness assemblies for Movember, diabetes, and vaping prevention",
+        "Managed student duty schedules, dispersal procedures, and uniform compliance tracking",
+        "Coordinated student presidents to support daily school operations and house events",
+        "Recording time between transition classes to ensure new transition plan was positively implemented"
+      ],
+      "image": ""
+    },
+    {
+      "id": "27r2ufr",
+      "role": "Assistant Head of Presidents",
+      "org": "House of Wisdom",
+      "period": "Year 9 (2024-2025)",
+      "summary": "Assisted in overseeing student presidents, daily school duties, and end-of-day dispersal operations for the floor. Managed uniform defaulter records and data tracking while proposing school-wide leadership badge design",
+      "initiatives": [
+        "Managed and organized uniform defaulters data to improve record accuracy and accountability.",
+        "Proposed a new and improved badge design for student and faculty leadership across the school.",
+        "Supported the coordination of student presidents across daily duties and dispersal routines."
+      ],
+      "image": ""
+    },
+    {
+      "id": "a5kngiz",
+      "role": "Head of Presidents",
+      "org": "House of Wisdom",
+      "period": "Year 8 (2023-2024)",
+      "summary": "Managed daily student duties and oversaw end-of-day dispersal operations for the whole floor and coordinated with student presidents to ensure smooth daily routines.",
+      "initiatives": [
+        "Managed and streamlined student dispersal procedures to ensure safe and orderly end-of-day transitions",
+        "Supervised and coordinated student presidents during assigned duties across the school"
+      ],
+      "image": ""
+    },
+    {
+      "id": "l1",
+      "role": "Assistant Head of House",
+      "org": "House of Wisdom",
+      "period": "Year 6 (2021-2022)",
+      "summary": "Supported the Head of House in managing daily operations and administrative tasks for the House of Wisdom. and Coordinating with the leadership team.",
+      "initiatives": [
+        "Coordinated meetings for student leadership members",
+        "Helped organize house reports and records",
+        "Assisted with communication across the leadership team."
       ],
       "image": "",
-      "sample": true
+      "sample": false
     }
   ],
   "badges": [
