@@ -3,7 +3,7 @@ window.PORTFOLIO_DATA = {
     "name": "Moez Alswafeeri",
     "eyebrow": "Student portfolio",
     "tagline": "Student, Leader, and Lifelong Learner",
-    "bio": "A High Achieving Student from The Westminster School, Dubai\nI'm willing to learn, adapt, and take action.",
+    "bio": "A High Achieving Student from The Westminster School, Dubai\nI'm willing to learn, adapt, and take action. Currently invested in graphic and web design.",
     "photo": "uploads/r1ivfq2-6m9a7485-copy.png",
     "email": "moezrezeq06@hotmail.com",
     "phone": "+971 55 560 4406",
@@ -711,64 +711,452 @@ window.PORTFOLIO_DATA = {
       "sample": false
     }
   ],
-  "cats": [
-    {
-      "id": "c1",
-      "name": "Awards",
-      "sample": true
-    },
-    {
-      "id": "c2",
-      "name": "Courses",
-      "sample": true
-    }
-  ],
+  "cats": [],
   "certs": [
     {
       "id": "t1",
-      "title": "Sample award certificate",
-      "issuer": "Issuing organisation",
-      "date": "2026",
-      "cat": "c1",
-      "file": "",
-      "ctype": "",
-      "fname": "",
-      "sample": true
+      "title": "Nutrition for Healthy Kids Virtual Campaign",
+      "issuer": "Dubai Health Authority",
+      "date": "2021",
+      "cat": "c2",
+      "file": "uploads/voh268h-nutrition-for-healthy-kids-virtual-campaign-left.png",
+      "ctype": "image/png",
+      "fname": "Nutrition for healthy kids virtual campaign_left.png",
+      "sample": false
     },
     {
       "id": "t2",
-      "title": "Sample course certificate",
-      "issuer": "Course provider",
-      "date": "2025",
-      "cat": "c2",
-      "file": "",
-      "ctype": "",
-      "fname": "",
-      "sample": true
-    }
-  ],
-  "acts": [
-    {
-      "id": "a1",
-      "title": "Regional Science Olympiad",
-      "kind": "competition",
-      "date": "2026",
-      "result": "Finalist",
-      "desc": "Sample entry. Describe the competition and your part in it.",
-      "image": "",
-      "sample": true
+      "title": "RGS Childrens Letter Writing Competition",
+      "issuer": "Royal Grammar School Guilford",
+      "date": "2022",
+      "cat": "c1",
+      "file": "uploads/1vvog4z-rgs-children-letter-writing-competitin-left.png",
+      "ctype": "image/png",
+      "fname": "RGS children letter writing competitin_left.png",
+      "sample": false
     },
     {
-      "id": "a2",
-      "title": "School Robotics Club",
-      "kind": "activity",
-      "date": "2025 to now",
-      "result": "",
-      "desc": "Sample entry. Describe what you work on for the school.",
-      "image": "",
-      "sample": true
+      "id": "r74n942",
+      "title": "Star Student - October 2017",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2017",
+      "file": "uploads/2nig4ox-year-2-star-student-october-left-2-180.png",
+      "ctype": "image/png",
+      "fname": "Year 2 Star Student October_left (2)_180.png"
+    },
+    {
+      "id": "5h426ss",
+      "title": "2nd Place - Science Quiztopia Interhouse Competition",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2018",
+      "file": "uploads/opzcs7p-year-3-science-quiztopia-left-2-.png",
+      "ctype": "image/png",
+      "fname": "Year 3 Science Quiztopia_left (2).png"
+    },
+    {
+      "id": "c8qcor7",
+      "title": "Star Student - Whole Year 2018-2019",
+      "cat": "c1",
+      "issuer": "The Westmintser School, Dubai",
+      "date": "2018-2019",
+      "file": "uploads/806pvai-year-3-star-student-left.png",
+      "ctype": "image/png",
+      "fname": "Year 3 Star Student_left.png"
+    },
+    {
+      "id": "lwqv46o",
+      "title": "100% Attendance - Year 4",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2020",
+      "file": "uploads/1dd0796-year-4-100-attendance-left.png",
+      "ctype": "image/png",
+      "fname": "Year 4 100% Attendance_left.png"
+    },
+    {
+      "id": "fm3gdp7",
+      "title": "GEMS Core Values - Year 4",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2019-2020",
+      "file": "uploads/58i4ymj-year-4-gems-core-values-left.png",
+      "ctype": "image/png",
+      "fname": "year 4 gems core values_left.png"
+    },
+    {
+      "id": "zm73za9",
+      "title": "2nd Place in Inter-Class SST 'Quiz it Now' Competition",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2023-2024",
+      "file": "uploads/yn451vo-year-8-sst-left.png",
+      "ctype": "image/png",
+      "fname": "year 8 SST_left.png"
+    },
+    {
+      "id": "gmlrneo",
+      "title": "Quiz O Math - Year 4",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2019-2020",
+      "file": "uploads/4roeuvd-year-4-quiz-o-math-left.png",
+      "ctype": "image/png",
+      "fname": "year 4 quiz o math_left.png"
+    },
+    {
+      "id": "fncdarn",
+      "title": "Active Participation in Remote Learning - Year 4",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2020",
+      "file": "uploads/rcjfg6d-year-4-remote-learning-left.png",
+      "ctype": "image/png",
+      "fname": "Year 4 Remote Learning_left.png"
+    },
+    {
+      "id": "lsf0stx",
+      "title": "Star Student - November 2019",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2019",
+      "file": "uploads/klnggu0-year-4-star-student-november-left.png",
+      "ctype": "image/png",
+      "fname": "year 4 star student november_left.png"
+    },
+    {
+      "id": "vogbnih",
+      "title": "250 House Points - Year 5",
+      "cat": "c1",
+      "issuer": "The Westmintser School, Dubai",
+      "date": "2020-2021",
+      "file": "uploads/6txdbtm-year-5-250-house-points-left.png",
+      "ctype": "image/png",
+      "fname": "Year 5 250 house points_left.png"
+    },
+    {
+      "id": "pedy9no",
+      "title": "Speaking and Reciation Competition 2020-2021",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2020-2021",
+      "file": "uploads/rltave7-year-5-speaking-and-recitation-left.png",
+      "ctype": "image/png",
+      "fname": "year 5 speaking and recitation_left.png"
+    },
+    {
+      "id": "7q3yc2e",
+      "title": "Star Student - September 2020",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2020",
+      "file": "uploads/c1lsk6l-year-5-star-student-september-left.png",
+      "ctype": "image/png",
+      "fname": "year 5 star student september_left.png"
+    },
+    {
+      "id": "pto7cau",
+      "title": "Graphic Designer for the Inter House 'Science Quiztopia' Competition",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2021-2022",
+      "file": "uploads/2re3uqv-year-6-graphic-designer-left.png",
+      "ctype": "image/png",
+      "fname": "year 6 graphic designer_left.png"
+    },
+    {
+      "id": "fcb17q5",
+      "title": "Award on 'Quiz Expo 2020'",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2021-2022",
+      "file": "uploads/ipsjqbe-year-6-quiz-expo-2020-left.png",
+      "ctype": "image/png",
+      "fname": "year 6 quiz expo 2020_left.png"
+    },
+    {
+      "id": "koum16v",
+      "title": "Star Student Whole Year 2021-2022",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2021-2022",
+      "file": "uploads/7stb97h-year-6-star-student-left.png",
+      "ctype": "image/png",
+      "fname": "year 6 star student_left.png"
+    },
+    {
+      "id": "kn92r5q",
+      "title": "Award on 'Scientific Invention'",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2021-2022",
+      "file": "uploads/rvbb9nv-year-6-scientific-invention-left.png",
+      "ctype": "image/png",
+      "fname": "year 6 scientific invention_left.png"
+    },
+    {
+      "id": "tsl8u08",
+      "title": "Youth Vision, Green Solution 2.0",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2022",
+      "file": "uploads/e4ytj5c-year-6-yvgs-2.0-left.png",
+      "ctype": "image/png",
+      "fname": "year 6 YVGS 2.0_left.png"
+    },
+    {
+      "id": "6oznx1d",
+      "title": "500 House Points - Year 7",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2022-2023",
+      "file": "uploads/4cowy1i-year-6-500-house-points.jpeg",
+      "ctype": "image/jpeg",
+      "fname": "year 6 500 house points.jpeg"
+    },
+    {
+      "id": "ksvpo6a",
+      "title": "100% Attendance - Year 7",
+      "cat": "c1",
+      "issuer": "The Westminster School Dubai",
+      "date": "October 2022",
+      "file": "uploads/886jq20-year-7-100-attendance-october-left.png",
+      "ctype": "image/png",
+      "fname": "year 7 100 attendance october_left.png"
+    },
+    {
+      "id": "zxyznhi",
+      "title": "Star Student for Science - Year 7",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "April 2023",
+      "file": "uploads/34xyapr-year-7-april-science-left.png",
+      "ctype": "image/png",
+      "fname": "year 7 april science_left.png"
+    },
+    {
+      "id": "sva3ayu",
+      "title": "Form Tutor Commendation - April",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2023-2024",
+      "file": "uploads/x92w21w-year-8-april-form-tutor-commendation-left.png",
+      "ctype": "image/png",
+      "fname": "year 8 april form tutor commendation_left.png"
+    },
+    {
+      "id": "ba62p0r",
+      "title": "Form Tutor Commendation - September",
+      "cat": "c1",
+      "issuer": "The Westminster School Dubai",
+      "date": "2023",
+      "file": "uploads/cj3cgcm-year-8-form-tutor-commendation-september-left.png",
+      "ctype": "image/png",
+      "fname": "year 8 form tutor commendation september_left.png"
+    },
+    {
+      "id": "7p6uexs",
+      "title": "2nd Place in Globex Competition",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2023-2024",
+      "file": "uploads/j78yjbh-year-8-globex-left.png",
+      "ctype": "image/png",
+      "fname": "year 8 globex_left.png"
+    },
+    {
+      "id": "vyxarxg",
+      "title": "General Proffeciency",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2023-2024",
+      "file": "uploads/dqxu1bj-year-9-general-profeciency-year-8-left.png",
+      "ctype": "image/png",
+      "fname": "year 9 general profeciency (year 8)_left.png"
+    },
+    {
+      "id": "v3ygn45",
+      "title": "Conducting Student Leadership Assembly",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2024",
+      "file": "uploads/3rd0h7g-year-9-conducting-leadership-assembly-left.png",
+      "ctype": "image/png",
+      "fname": "year 9 conducting leadership assembly_left.png"
+    },
+    {
+      "id": "vkg4vsw",
+      "title": "1st Place as Journalist in Arab League",
+      "cat": "c1",
+      "issuer": "The Westminster School Dubai",
+      "date": "2025-2026",
+      "file": "uploads/qlux5ka-year-10-1st-place-arab-league-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 1st place arab league_left.png"
+    },
+    {
+      "id": "khqbvna",
+      "title": "Star Student for Computer Science - Year 9",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "October 2024",
+      "file": "uploads/gb6u3ad-year-9-october-cs-left.png",
+      "ctype": "image/png",
+      "fname": "year 9 october CS_left.png"
+    },
+    {
+      "id": "co96elk",
+      "title": "Physics Exhibition",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2024-2025",
+      "file": "uploads/911uggm-year-9-physics-exhibition-left.png",
+      "ctype": "image/png",
+      "fname": "year 9 physics exhibition_left.png"
+    },
+    {
+      "id": "yvx5icu",
+      "title": "Star Student for SST - Year 9",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2025",
+      "file": "uploads/70mxbo0-year-9-star-student-april-sst-left.png",
+      "ctype": "image/png",
+      "fname": "year 9 star student april SST_left.png"
+    },
+    {
+      "id": "bwwwjf9",
+      "title": "Designing Student Leader Badges",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2025-2026",
+      "file": "uploads/pdwwol7-year-10-badges-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 badges_left.png"
+    },
+    {
+      "id": "0n8pljz",
+      "title": "Canon Product Photography Workshop",
+      "cat": "c2",
+      "issuer": "Canon Middle East and Symbiosis International University",
+      "date": "2025",
+      "file": "uploads/dicoecv-year-10-canon-workshop-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 canon workshop_left.png"
+    },
+    {
+      "id": "h8nsozv",
+      "title": "Cat4 Topper",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2024-2025",
+      "file": "uploads/qbf7qd5-year-10-cat4-topper-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 cat4 topper_left.png"
+    },
+    {
+      "id": "hdqndmn",
+      "title": "GEMS Core Values - Year 10",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2024-2025",
+      "file": "uploads/h53d5bb-year-10-gems-core-values-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 gems core values_left.png"
+    },
+    {
+      "id": "expj8m5",
+      "title": "GEMS Core Value - Excellence - Year 10",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2025-2026",
+      "file": "uploads/bbl2g8o-year-10-gems-excellence-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 gems excellence_left.png"
+    },
+    {
+      "id": "56g5vp6",
+      "title": "General Proffeciency ",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2024-2025",
+      "file": "uploads/p0xxbll-year-10-general-profeciency-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 general profeciency_left.png"
+    },
+    {
+      "id": "tzx1lw0",
+      "title": "Runner Up for the Best Customer Experience Award",
+      "cat": "c1",
+      "issuer": "Commercium TWS, Dubai",
+      "date": "2026",
+      "file": "uploads/c5zqnch-year-10-market-day-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 market day_left.png"
+    },
+    {
+      "id": "snj89v6",
+      "title": "Principals Award",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2024-2025",
+      "file": "uploads/brynv1k-year-10-principals-award-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 principals award_left.png"
+    },
+    {
+      "id": "awciu3t",
+      "title": "Progress Test Topper",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2024-2025",
+      "file": "uploads/7f5w1r1-year-10-progress-test-topper-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 progress test topper_left.png"
+    },
+    {
+      "id": "kjukz7z",
+      "title": "Star Student for French - Year 10",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "September 2025",
+      "file": "uploads/gswabf5-year-10-star-student-september-french-left.png",
+      "ctype": "image/png",
+      "fname": "year 10 star student september french_left.png"
+    },
+    {
+      "id": "cwihyce",
+      "title": "Outstanding Achievements and Contributions - Special Recognition Award",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2025-2026",
+      "file": "uploads/gyon4m9-year-11-outstanding-achievements-and-contributions-left.png",
+      "ctype": "image/png",
+      "fname": "year 11 outstanding achievements and contributions_left.png"
+    },
+    {
+      "id": "t3d48rg",
+      "title": "Highest Mark In Islamic Education for 2 Consectuive Years",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2025-2026 | 2024-2025",
+      "file": "uploads/ir3jc5n-yr-11-highest-in-islamic-left.png",
+      "ctype": "image/png",
+      "fname": "yr 11 highest in islamic_left.png"
+    },
+    {
+      "id": "dglllrp",
+      "title": "Highest in Mark Arabic for 2 Consectuive Years",
+      "cat": "c1",
+      "issuer": "The Westminster School, Dubai",
+      "date": "2025-2026 | 2024-2025",
+      "file": "uploads/jnfyjcn-year-11-highest-in-arabic-left.png",
+      "ctype": "image/png",
+      "fname": "year 11 highest in arabic_left.png"
     }
   ],
+  "acts": [],
   "text": {
     "heroHello": "Hello, I’m",
     "heroCta1": "Get in touch",
@@ -830,9 +1218,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       "key": "academic",
-      "title": "Academic",
+      "title": "Academics",
       "note": "My report cards, year by year.",
-      "nav": "Academic",
+      "nav": "Academics",
       "show": true
     },
     {
@@ -845,15 +1233,15 @@ window.PORTFOLIO_DATA = {
     {
       "key": "activities",
       "title": "Competitions and activities",
-      "note": "What I work on for my school and the competitions I have entered.",
-      "nav": "Activities",
+      "note": "",
+      "nav": "Competitions",
       "show": true
     },
     {
       "key": "contact",
       "title": "Contact me",
       "note": "",
-      "nav": "Contact",
+      "nav": "Contact Me",
       "show": true
     }
   ]
